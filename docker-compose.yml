@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: my_bot
+    environment:
+      - TOKEN=你的机器人Token
+      - API_KEY=你的API密钥
+    volumes:
+      - .:/app
+    restart: always
